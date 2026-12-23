@@ -42,6 +42,7 @@ jobs:
           command: release
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
+          CARGO_RESOLVER_INCOMPATIBLE_PUBLISH_AGE: allow
 
   update-release-pull-request:
     name: Update release pull request
